@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Spandana — Full Stack Developer</title>
+<meta name="description" content="Portfolio of Spandana, Full Stack Development Intern at DevAlpha Technologies.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="pulse-progress" id="pulseProgress"></div>
+
+<!-- ================= NAV ================= -->
+<header class="nav" id="nav">
+  <a href="#top" class="nav__mark">
+    <span class="nav__pulse-icon" aria-hidden="true">
+      <svg viewBox="0 0 40 20" width="28" height="14">
+        <polyline points="0,10 10,10 14,2 18,18 22,10 40,10" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </span>
+    Spandana
+  </a>
+
+  <nav class="nav__links" id="navLinks">
+    <a href="#work"><span class="nav__tag">01</span>Work</a>
+    <a href="#skills"><span class="nav__tag">02</span>Skills</a>
+    <a href="#about"><span class="nav__tag">03</span>About</a>
+    <a href="#contact"><span class="nav__tag">04</span>Contact</a>
+  </nav>
+
+  <button class="nav__toggle" id="navToggle" aria-label="Toggle theme">
+    <span id="themeIcon">◐</span>
+  </button>
+
+  <button class="nav__burger" id="navBurger" aria-label="Toggle menu">
+    <span></span><span></span><span></span>
+  </button>
+</header>
+
+<!-- ================= HERO ================= -->
+<section class="hero" id="top">
+  <div class="hero__inner">
+    <p class="hero__eyebrow reveal">
+      <span class="status-dot"></span> currently interning &mdash; DevAlpha Technologies
+    </p>
+
+    <h1 class="hero__title reveal">
+      Spandana
+      <svg class="hero__pulse-line" id="heroPulse" viewBox="0 0 800 80" preserveAspectRatio="none">
+        <polyline points="0,40 140,40 165,10 190,70 215,40 800,40" fill="none" stroke="var(--pulse)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </h1>
+
+    <p class="hero__role reveal">
+      <span id="typedRole"></span><span class="cursor">|</span>
+    </p>
+
+    <p class="hero__desc reveal">
+      In Sanskrit, <em>spandana</em> means pulse &mdash; the faint, steady signal that means a
+      system is alive. That's the idea behind this site: every project below is a signal I've
+      shipped, from first commit to the version you're looking at now.
+    </p>
+
+    <div class="hero__cta reveal">
+      <a href="#work" class="btn btn--primary">View the work</a>
+      <a href="#contact" class="btn btn--ghost">Get in touch</a>
+    </div>
+  </div>
+
+  <button class="hero__scroll" id="scrollCue" aria-label="Scroll to work">
+    <span>scroll</span>
+    <span class="hero__scroll-line"></span>
+  </button>
+</section>
+
+<div class="divider" aria-hidden="true"><svg viewBox="0 0 1200 24" preserveAspectRatio="none"><polyline points="0,12 500,12 520,2 540,22 560,12 1200,12" fill="none" stroke="currentColor" stroke-width="2"/></svg></div>
+
+<!-- ================= WORK / STATUS LOG ================= -->
+<section class="work" id="work">
+  <div class="section-head">
+    <p class="section-head__tag reveal">build log</p>
+    <h2 class="section-head__title reveal">Four tasks. One escalating build.</h2>
+    <p class="section-head__desc reveal">
+      The DevAlpha internship is structured as a difficulty ramp &mdash; each task adds a layer
+      the last one didn't need. Here's where each one currently stands.
+    </p>
+  </div>
+
+  <div class="project-grid">
+
+    <article class="project-card reveal" data-status="live">
+      <div class="project-card__top">
+        <span class="tag tag--live">● live</span>
+        <span class="tag tag--mono">task / 01</span>
+      </div>
+      <h3>Portfolio Web App</h3>
+      <p class="project-card__desc">
+        The site you're on right now. A responsive, single-page portfolio with a typing hero,
+        scroll reveals and a component system built for reuse across the rest of the internship.
+      </p>
+      <ul class="project-card__stack">
+        <li>HTML5</li><li>CSS3</li><li>JavaScript</li>
+      </ul>
+      <div class="project-card__links">
+        <a href="#top">View live ↗</a>
+        <a href="#" onclick="return false;" class="is-disabled">Source</a>
+      </div>
+    </article>
+
+    <article class="project-card reveal" data-status="live">
+      <div class="project-card__top">
+        <span class="tag tag--live">● live</span>
+        <span class="tag tag--mono">task / 02</span>
+      </div>
+      <h3>Student Management System</h3>
+      <p class="project-card__desc">
+        A full CRUD dashboard: live stats, searchable/filterable records, validated add/edit
+        forms with duplicate-email detection, and CSV export &mdash; all persisted to localStorage.
+      </p>
+      <ul class="project-card__stack">
+        <li>JavaScript</li><li>localStorage</li><li>CSV export</li>
+      </ul>
+      <div class="project-card__links">
+        <a href="#" onclick="return false;">View live ↗</a>
+        <a href="#" onclick="return false;" class="is-disabled">Source</a>
+      </div>
+    </article>
+
+    <article class="project-card reveal" data-status="progress">
+      <div class="project-card__top">
+        <span class="tag tag--progress">● in progress</span>
+        <span class="tag tag--mono">task / 03</span>
+      </div>
+      <h3>Authentication Platform</h3>
+      <p class="project-card__desc">
+        Multi-page auth flow &mdash; login, registration, OTP-simulated password recovery, and a
+        protected dashboard with profile management, a password-strength meter and an admin
+        activity log.
+      </p>
+      <ul class="project-card__stack">
+        <li>Auth flows</li><li>Session state</li><li>Admin views</li>
+      </ul>
+      <div class="project-card__links">
+        <a href="#" onclick="return false;" class="is-disabled">View live ↗</a>
+        <a href="#" onclick="return false;" class="is-disabled">Source</a>
+      </div>
+    </article>
+
+    <article class="project-card project-card--queued reveal" data-status="queued">
+      <div class="project-card__top">
+        <span class="tag tag--queued">● queued</span>
+        <span class="tag tag--mono">task / 04</span>
+      </div>
+      <h3>Production-Level Full Stack App</h3>
+      <p class="project-card__desc">
+        The capstone: a scalable, deployed full stack application. Requirements are locked in
+        &mdash; build starts once Task 03 ships.
+      </p>
+      <ul class="project-card__stack">
+        <li>TBD stack</li><li>Deployment</li><li>Scalability</li>
+      </ul>
+      <div class="project-card__links">
+        <span class="is-disabled">Not yet shipped</span>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<div class="divider" aria-hidden="true"><svg viewBox="0 0 1200 24" preserveAspectRatio="none"><polyline points="0,12 500,12 520,2 540,22 560,12 1200,12" fill="none" stroke="currentColor" stroke-width="2"/></svg></div>
+
+<!-- ================= SKILLS ================= -->
+<section class="skills" id="skills">
+  <div class="section-head">
+    <p class="section-head__tag reveal">signal groups</p>
+    <h2 class="section-head__title reveal">What I build with</h2>
+    <p class="section-head__desc reveal">
+      Grouped the way I actually reach for them &mdash; by the job they do, not alphabetically.
+    </p>
+  </div>
+
+  <div class="skills-grid">
+    <div class="skill-group reveal">
+      <h3><span class="skill-group__index">FE</span>Frontend</h3>
+      <div class="chip-row">
+        <span class="chip">HTML5</span>
+        <span class="chip">CSS3</span>
+        <span class="chip">JavaScript (ES6+)</span>
+        <span class="chip">Responsive Design</span>
+        <span class="chip">DOM APIs</span>
+      </div>
+    </div>
+
+    <div class="skill-group reveal">
+      <h3><span class="skill-group__index">BE</span>Backend &amp; Data</h3>
+      <div class="chip-row">
+        <span class="chip">Node.js</span>
+        <span class="chip">REST APIs</span>
+        <span class="chip">localStorage</span>
+        <span class="chip">JSON</span>
+        <span class="chip">Auth flows</span>
+      </div>
+    </div>
+
+    <div class="skill-group reveal">
+      <h3><span class="skill-group__index">TL</span>Tooling &amp; Workflow</h3>
+      <div class="chip-row">
+        <span class="chip">Git &amp; GitHub</span>
+        <span class="chip">VS Code</span>
+        <span class="chip">Chrome DevTools</span>
+        <span class="chip">Agile task cycles</span>
+      </div>
+    </div>
+
+    <div class="skill-group reveal">
+      <h3><span class="skill-group__index">NX</span>Currently Sharpening</h3>
+      <div class="chip-row">
+        <span class="chip">React</span>
+        <span class="chip">Express</span>
+        <span class="chip">Databases (SQL/NoSQL)</span>
+        <span class="chip">Deployment &amp; CI</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider" aria-hidden="true"><svg viewBox="0 0 1200 24" preserveAspectRatio="none"><polyline points="0,12 500,12 520,2 540,22 560,12 1200,12" fill="none" stroke="currentColor" stroke-width="2"/></svg></div>
+
+<!-- ================= ABOUT ================= -->
+<section class="about" id="about">
+  <div class="about__grid">
+    <div class="about__text reveal">
+      <p class="section-head__tag">about</p>
+      <h2 class="section-head__title">Steady output, on purpose.</h2>
+      <p>
+        I'm a Full Stack Development Intern at DevAlpha Technologies, working through a
+        four-task ramp that goes from a static portfolio to a production-deployed application.
+        I like systems that stay legible under pressure &mdash; code you can still read at 2am,
+        forms that tell you exactly what went wrong, dashboards that don't lie about their data.
+      </p>
+      <p>
+        Every task in this internship is public here as it ships. No task gets marked
+        <strong>live</strong> until it actually works end-to-end.
+      </p>
+    </div>
+
+    <div class="about__pulse reveal" aria-hidden="true">
+      <svg viewBox="0 0 300 200">
+        <polyline points="0,100 60,100 75,40 95,160 115,100 300,100" fill="none" stroke="var(--teal)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <span class="about__pulse-label">status: alive</span>
+    </div>
+  </div>
+</section>
+
+<div class="divider" aria-hidden="true"><svg viewBox="0 0 1200 24" preserveAspectRatio="none"><polyline points="0,12 500,12 520,2 540,22 560,12 1200,12" fill="none" stroke="currentColor" stroke-width="2"/></svg></div>
+
+<!-- ================= CONTACT ================= -->
+<section class="contact" id="contact">
+  <div class="section-head">
+    <p class="section-head__tag reveal">send a signal</p>
+    <h2 class="section-head__title reveal">Let's talk about work</h2>
+    <p class="section-head__desc reveal">
+      Have a project, a role, or just a question about how something here was built?
+      This goes straight through.
+    </p>
+  </div>
+
+  <form class="contact-form reveal" id="contactForm" novalidate>
+    <div class="field">
+      <label for="name">Name</label>
+      <input type="text" id="name" name="name" placeholder="Your name" required>
+      <span class="field__error" id="nameError"></span>
+    </div>
+
+    <div class="field">
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" placeholder="you@email.com" required>
+      <span class="field__error" id="emailError"></span>
+    </div>
+
+    <div class="field">
+      <label for="message">Message</label>
+      <textarea id="message" name="message" rows="5" placeholder="What's the project?" required></textarea>
+      <span class="field__error" id="messageError"></span>
+    </div>
+
+    <button type="submit" class="btn btn--primary btn--block" id="submitBtn">
+      <span id="submitLabel">Send message</span>
+    </button>
+  </form>
+</section>
+
+<footer class="footer">
+  <p>Designed &amp; built by Spandana &mdash; <span class="footer__pulse">Task 01 · DevAlpha Technologies</span></p>
+  <p class="footer__year" id="year"></p>
+</footer>
+
+<div class="toast" id="toast"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
